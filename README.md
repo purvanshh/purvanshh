@@ -28,8 +28,8 @@
 ## Featured Projects
 
 ### [PayShield](https://github.com/purvanshh/PayShield)
-Real-time UPI fraud detection engine with multi-layer scoring (statistical rules → GNN → LLM investigation), 14-agent orchestration, and production-ready ops. Achieves p50 < 50ms decision latency on L1+L2 scoring with async deep investigation via Celery workers.
-- *Tech:* Python, FastAPI, PyTorch Geometric, Celery, Redis, PostgreSQL, Neo4j, Ollama (llama3.1:8b), React, Docker, Kubernetes, Prometheus, SHAP
+Return-risk scorer for Indian e‑commerce: 7‑feature XGBoost that flags orders before shipment (LOW/MEDIUM/HIGH). Saves fashion merchants ₹17.4L/month at Stage 1 (basic data) and ₹53.5L/month for premium electronics at Stage 3 (mature instrumentation). Measured PR‑AUC improves from 0.7991 (Stage 1) to 0.9497 (Stage 3) across three data-maturity scenarios. Live agent orchestration (transaction, profile, reflection) analyses scored orders via Redis heartbeats.
+- *Tech:* Python, FastAPI, XGBoost, Redis, React, Docker, Celery, Prometheus, SHAP
 
 ### [Lynx](https://github.com/purvanshh/Lynx)
 Real-time, multi-agent Bayesian fusion system identifying interview candidates in video conferences by pooling observations across six independent signal agents (temporal, behavioral, visual, text) via a log-odds arbitrator.
