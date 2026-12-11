@@ -72,6 +72,6 @@ Evaluation pipelines and ablations for CNN-based plant disease detection from dr
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/purvanshh/purvanshh/refs/heads/output/github-snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/purvanshh/purvanshh/refs/heads/output/github-snake.svg" alt="A snake eating Purvansh's GitHub contribution graph" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/purvanshh/purvanshh/refs/heads/output/profile-night-rainbow.svg"/>
+  <img src="https://raw.githubusercontent.com/purvanshh/purvanshh/refs/heads/output/profile-green-animate.svg" alt="3D isometric chart of Purvansh's GitHub contributions over the past year, with commit, star, pull request and language stats" width="100%"/>
 </picture>
