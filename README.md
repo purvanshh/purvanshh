@@ -163,8 +163,8 @@ Config-driven evaluation pipelines and ablation studies on CNN-based aerial plan
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/purvanshh/purvanshh/output/github-snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/purvanshh/purvanshh/output/github-snake.svg" alt="A snake eating Purvansh's GitHub contribution graph" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/purvanshh/purvanshh/refs/heads/output/github-snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/purvanshh/purvanshh/refs/heads/output/github-snake.svg" alt="A snake eating Purvansh's GitHub contribution graph" width="100%"/>
 </picture>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d9488,50:0f3d3e,100:0d1117&height=110&section=footer" alt="" width="100%"/>
