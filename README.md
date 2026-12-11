@@ -1,6 +1,4 @@
-## Purvansh Sahu
-
-Backend · Applied ML · ML research intern at IIT Madras
+<img src="./assets/header.svg" alt="Purvansh Sahu. Backend, applied ML and agent systems; ML research intern at IIT Madras. Currently building Termer, Nexora, PRGuard AI, ARJUNA and DRISE." width="100%"/>
 
 I'm a 4th-year CS student at Scaler School of Technology & BITS Pilani (2023–2027), based in Bangalore. I build backend and AI systems where a model's output is never the last word: a deterministic verifier checks the outcome, every score cites its evidence, and writes wait for a human.
 
