@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290" role="img" aria-label="Termer: Hiring test that scores how a candidate debugs a broken simulated machine, not just whether the fix worked.">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}.pulse{animation:p 2s ease-in-out infinite}@keyframes p{0%,100%{opacity:1}50%{opacity:.25}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient><radialGradient id="gl" cx="1" cy="0" r=".9"><stop offset="0" stop-color="#39d353" stop-opacity=".10"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></radialGradient></defs>
+<rect x=".5" y=".5" width="599" height="289" rx="12" fill="url(#bg)" stroke="#30363d"/>
+<rect x=".5" y=".5" width="599" height="289" rx="12" fill="url(#gl)"/>
+<rect x="1" y="1" width="598" height="288" rx="11.5" fill="none" stroke="#39d353" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="90 1772" opacity=".9"><animate attributeName="stroke-dashoffset" from="0" to="-1862" dur="6.0s" begin="0.0s" repeatCount="indefinite"/></rect>
+<text x="28" y="40" fill="#39d353" font-size="14">~/termer</text>
+<rect x="496" y="22" width="76" height="26" rx="13" fill="#39d353" fill-opacity=".12" stroke="#39d353" stroke-opacity=".45"/><circle class="pulse" cx="511" cy="35" r="4" fill="#39d353"/><text x="522" y="40" fill="#39d353" font-size="14">live</text>
+<text x="28" y="82" fill="#e6edf3" font-size="28" font-weight="700">Termer</text>
+<text x="28" y="112" fill="#8b949e" font-size="14.5">Hiring test that scores how a candidate debugs a broken</text>
+<text x="28" y="134" fill="#8b949e" font-size="14.5">simulated machine, not just whether the fix worked.</text>
+<text x="28" y="186" fill="#39d353" font-size="30" font-weight="700">89</text><text x="28" y="208" fill="#8b949e" font-size="13">tests passing</text>
+<text x="161.39999999999998" y="186" fill="#39d353" font-size="30" font-weight="700">5×50</text><text x="161.39999999999998" y="208" fill="#8b949e" font-size="13">deterministic seeds</text>
+<rect x="28" y="244" width="77" height="24" rx="6" fill="#21262d" stroke="#30363d"/><text x="39" y="260.5" fill="#c9d1d9" font-size="13">Workers</text>
+<rect x="112.6" y="244" width="139" height="24" rx="6" fill="#21262d" stroke="#30363d"/><text x="123.6" y="260.5" fill="#c9d1d9" font-size="13">Durable Objects</text>
+<rect x="259.6" y="244" width="38" height="24" rx="6" fill="#21262d" stroke="#30363d"/><text x="270.6" y="260.5" fill="#c9d1d9" font-size="13">D1</text>
+<rect x="305.20000000000005" y="244" width="69" height="24" rx="6" fill="#21262d" stroke="#30363d"/><text x="316.20000000000005" y="260.5" fill="#c9d1d9" font-size="13">Claude</text>
+</svg>

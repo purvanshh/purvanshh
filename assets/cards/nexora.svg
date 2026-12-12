@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290" role="img" aria-label="Nexora: Office-task agent that plans, runs real tools, asks before every write and verifies the outcome itself.">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}.pulse{animation:p 2s ease-in-out infinite}@keyframes p{0%,100%{opacity:1}50%{opacity:.25}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient><radialGradient id="gl" cx="1" cy="0" r=".9"><stop offset="0" stop-color="#39d353" stop-opacity=".10"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></radialGradient></defs>
+<rect x=".5" y=".5" width="599" height="289" rx="12" fill="url(#bg)" stroke="#30363d"/>
+<rect x=".5" y=".5" width="599" height="289" rx="12" fill="url(#gl)"/>
+<rect x="1" y="1" width="598" height="288" rx="11.5" fill="none" stroke="#39d353" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="90 1772" opacity=".9"><animate attributeName="stroke-dashoffset" from="0" to="-1862" dur="6.7s" begin="0.7s" repeatCount="indefinite"/></rect>
+<text x="28" y="40" fill="#39d353" font-size="14">~/nexora</text>
+<rect x="496" y="22" width="76" height="26" rx="13" fill="#39d353" fill-opacity=".12" stroke="#39d353" stroke-opacity=".45"/><circle class="pulse" cx="511" cy="35" r="4" fill="#39d353"/><text x="522" y="40" fill="#39d353" font-size="14">live</text>
+<text x="28" y="82" fill="#e6edf3" font-size="28" font-weight="700">Nexora</text>
+<text x="28" y="112" fill="#8b949e" font-size="14.5">Office-task agent that plans, runs real tools, asks before</text>
+<text x="28" y="134" fill="#8b949e" font-size="14.5">every write and verifies the outcome itself.</text>
+<text x="28" y="186" fill="#39d353" font-size="30" font-weight="700">10/10</text><text x="28" y="208" fill="#8b949e" font-size="13">invoice runs</text>
+<text x="153.6" y="186" fill="#39d353" font-size="30" font-weight="700">10/10</text><text x="153.6" y="208" fill="#8b949e" font-size="13">leave writes</text>
+<rect x="28" y="244" width="69" height="24" rx="6" fill="#21262d" stroke="#30363d"/><text x="39" y="260.5" fill="#c9d1d9" font-size="13">Python</text>
+<rect x="104.8" y="244" width="77" height="24" rx="6" fill="#21262d" stroke="#30363d"/><text x="115.8" y="260.5" fill="#c9d1d9" font-size="13">FastAPI</text>
+<rect x="189.39999999999998" y="244" width="100" height="24" rx="6" fill="#21262d" stroke="#30363d"/><text x="200.39999999999998" y="260.5" fill="#c9d1d9" font-size="13">Playwright</text>
+<rect x="297.4" y="244" width="69" height="24" rx="6" fill="#21262d" stroke="#30363d"/><text x="308.4" y="260.5" fill="#c9d1d9" font-size="13">OpenAI</text>
+</svg>

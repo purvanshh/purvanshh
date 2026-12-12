@@ -1,20 +1,34 @@
-<img src="./assets/header.svg" alt="Purvansh Sahu. Backend, applied ML and agent systems; ML research intern at IIT Madras. Currently building Termer, Nexora, PRGuard AI, ARJUNA and DRISE." width="100%"/>
+<img src="./assets/header.svg" alt="Purvansh Sahu. Backend, applied ML and agent systems; AI/ML intern at IIT Madras. Currently building Termer, Nexora, PRGuard AI, ARJUNA and DRISE." width="100%"/>
 
 I'm a 4th-year CS student at Scaler School of Technology & BITS Pilani (2023–2027), based in Bangalore. I build backend and AI systems where a model's output is never the last word: a deterministic verifier checks the outcome, every score cites its evidence, and writes wait for a human.
 
 [Portfolio](https://purvanshsahu.site) · [LinkedIn](https://linkedin.com/in/purvansh-sahu) · [Email](mailto:purvansh.23bcs10169@sst.scaler.com)
 
-<img src="./assets/terminal.svg" alt="Animated terminal. whoami prints Purvansh Sahu, backend and applied ML, ML research intern at IIT Madras. ls lists termer, nexora, prguard-ai, arjuna and drise. verify prints: Termer 89 tests across 5 challenges times 50 seeds; Nexora 10 of 10 invoice runs and 10 of 10 leave writes; PRGuard AI 0.92 F1 on 50 real CVE-fix PRs; ARJUNA 188 real flights with 0 expert labels missed; DRISE 0.623 field F1 and 100 percent schema-valid JSON." width="100%"/>
+<img src="./assets/terminal.svg" alt="Animated terminal. whoami prints Purvansh Sahu, backend and applied ML, AI/ML intern at IIT Madras. ls lists termer, nexora, prguard-ai, arjuna and drise. verify prints: Termer 89 tests across 5 challenges times 50 seeds; Nexora 10 of 10 invoice runs and 10 of 10 leave writes; PRGuard AI 0.92 F1 on 50 real CVE-fix PRs; ARJUNA 188 real flights with 0 expert labels missed; DRISE 0.623 field F1 and 100 percent schema-valid JSON." width="100%"/>
 
-### Projects
+### `$ ls ~/projects`
 
-| Project | What it does | |
-| :--- | :--- | :--- |
-| **[Termer](https://github.com/purvanshh/Termer)** | Hiring test that scores *how* a candidate debugs a broken simulated machine, not just whether the fix worked | [live](https://termer.termer.workers.dev) |
-| **[Nexora](https://github.com/purvanshh/Nexora)** | Office-task agent that asks before every write and verifies the outcome itself | [live](https://nexora-delta-red.vercel.app) |
-| **[PRGuard AI](https://github.com/purvanshh/PRGuard-AI)** | Parallel Style, Logic and Security review agents; 0.92 F1 on 50 real CVE-fix PRs | [live](https://frontend-chi-three-97.vercel.app) |
-| **ARJUNA** | Drone flight log forensics: what the drone was told, what it thought, what really happened | [live](https://uav-telemetry.vercel.app) |
-| **[DRISE](https://github.com/purvanshh/DRISE-experiments)** | Documents → validated JSON with LayoutLMv3; beats LLM-only baselines at ~⅓ the cost | [model](https://huggingface.co/purvanshh/drise-layoutlmv3-cord-funsd) |
+<p align="center">
+  <a href="https://github.com/purvanshh/Termer"><img src="./assets/cards/termer.svg" width="49%" alt="Termer, live. Hiring test that scores how a candidate debugs a broken simulated machine. 89 tests passing, 5 challenges by 50 deterministic seeds. Cloudflare Workers, Durable Objects, D1, Claude."/></a>
+  <a href="https://github.com/purvanshh/Nexora"><img src="./assets/cards/nexora.svg" width="49%" alt="Nexora, live. Office-task agent that asks before every write and verifies the outcome itself. 10 of 10 invoice runs and 10 of 10 leave writes. Python, FastAPI, Playwright, OpenAI."/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/purvanshh/PRGuard-AI"><img src="./assets/cards/prguard.svg" width="49%" alt="PRGuard AI, live. Parallel Style, Logic and Security review agents. 0.92 F1 on CVE-fix PRs, under 30 seconds median review. Celery, Redis, ChromaDB, tree-sitter."/></a>
+  <a href="https://uav-telemetry.vercel.app"><img src="./assets/cards/arjuna.svg" width="49%" alt="ARJUNA, in progress. Drone flight log forensics. 188 real flights, 0 expert labels missed. pyulog, NumPy, FastAPI, Next.js."/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/purvanshh/DRISE-experiments"><img src="./assets/cards/drise.svg" width="49%" alt="DRISE, model on Hugging Face. Documents to validated JSON with LayoutLMv3. 0.623 field F1, 100 percent schema-valid JSON. PyTorch, LayoutLMv3, PaddleOCR."/></a>
+  <a href="https://github.com/purvanshh?tab=repositories"><img src="./assets/cards/more.svg" width="49%" alt="More projects: PayShield, Lynx, SentinelOps, Ollive and AuditLend. Browse all repositories."/></a>
+</p>
+
+<p align="center">
+  <b>Live:</b>
+  <a href="https://termer.termer.workers.dev">Termer</a> ·
+  <a href="https://nexora-delta-red.vercel.app">Nexora</a> ·
+  <a href="https://frontend-chi-three-97.vercel.app">PRGuard AI</a> ·
+  <a href="https://uav-telemetry.vercel.app">ARJUNA</a> ·
+  <a href="https://huggingface.co/purvanshh/drise-layoutlmv3-cord-funsd">DRISE model</a>
+</p>
 
 <details>
 <summary>Project notes</summary>
@@ -58,12 +72,11 @@ I'm a 4th-year CS student at Scaler School of Technology & BITS Pilani (2023–2
 
 </details>
 
-### Experience
+### `$ cat ~/experience`
 
-**ML & Python Intern, IIT Madras** · Jan 2026 – present
-Evaluation pipelines and ablations for CNN-based plant disease detection from drone imagery under distribution shift, with ICAR–NRC for Banana. Now building ARJUNA.
+<img src="./assets/cards/experience.svg" width="100%" alt="AI/ML Intern at IIT Madras, January 2026 to present. Evaluation pipelines and ablation studies for CNN-based plant disease detection from drone imagery under distribution shift, with ICAR-NRC for Banana. Now building ARJUNA flight log analysis."/>
 
-### Stack
+### `$ which stack`
 
 <img src="https://skillicons.dev/icons?i=py,ts,fastapi,nextjs,react,redis,postgres,docker,kubernetes,cloudflare,pytorch,githubactions&theme=dark" alt="Python, TypeScript, FastAPI, Next.js, React, Redis, PostgreSQL, Docker, Kubernetes, Cloudflare, PyTorch, GitHub Actions" height="40"/>
 
