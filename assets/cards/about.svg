@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="280" viewBox="0 0 1220 280" role="img" aria-labelledby="t d">
+<title id="t">About Purvansh</title>
+<desc id="d">4th-year CS student at Scaler School of Technology and BITS Pilani (2023 to 2027), based in Bangalore, AI/ML intern at IIT Madras. I build backend and AI systems where a model's output is never the last word: a deterministic verifier checks the outcome, every score cites its evidence, and writes wait for a human.</desc>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}.pulse{animation:p 2s ease-in-out infinite}@keyframes p{0%,100%{opacity:1}50%{opacity:.25}}.ck{opacity:0;animation:in .5s ease-out forwards}@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient><radialGradient id="gl" cx="0" cy="0" r=".7"><stop offset="0" stop-color="#39d353" stop-opacity=".08"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></radialGradient></defs>
+<rect x=".5" y=".5" width="1219" height="279" rx="12" fill="url(#bg)" stroke="#30363d"/>
+<rect x=".5" y=".5" width="1219" height="279" rx="12" fill="url(#gl)"/>
+<rect x="1" y="1" width="1218" height="278" rx="11.5" fill="none" stroke="#39d353" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="110 2992"><animate attributeName="stroke-dashoffset" from="0" to="-3102" dur="9s" repeatCount="indefinite"/></rect>
+<text x="32" y="44" fill="#39d353" font-size="14">~/about</text>
+<text x="32" y="86" fill="#e6edf3" font-size="26" font-weight="700">Hi, I'm Purvansh <tspan fill="#39d353">_</tspan></text>
+<rect x="32" y="106" width="291" height="28" rx="14" fill="#58a6ff" fill-opacity=".10" stroke="#58a6ff" stroke-opacity=".45"/>
+<text x="44" y="125" fill="#58a6ff" font-size="14">4th-year CS · SST × BITS Pilani</text>
+<rect x="332.59999999999997" y="106" width="162" height="28" rx="14" fill="#8b949e" fill-opacity=".10" stroke="#8b949e" stroke-opacity=".45"/>
+<text x="344.59999999999997" y="125" fill="#8b949e" font-size="14">Bangalore, India</text>
+<rect x="504.19999999999993" y="106" width="255" height="28" rx="14" fill="#39d353" fill-opacity=".10" stroke="#39d353" stroke-opacity=".45"/>
+<circle class="pulse" cx="519.1999999999999" cy="120" r="4" fill="#39d353"/>
+<text x="531.1999999999999" y="125" fill="#39d353" font-size="14">AI/ML intern @ IIT Madras</text>
+<text x="32" y="178" fill="#c9d1d9" font-size="17">I build backend and AI systems where a model's</text>
+<text x="32" y="204" fill="#c9d1d9" font-size="17">output is never the last word.</text>
+<text x="32" y="244" fill="#8b949e" font-size="14">2023 – 2027 · backend · applied ml · agent systems</text>
+<line x1="820" y1="40" x2="820" y2="240" stroke="#30363d"/>
+<text x="850" y="44" fill="#8b949e" font-size="14">$ cat principles</text>
+<g class="ck" style="animation-delay:0.40s"><rect x="850" y="80" width="34" height="34" rx="8" fill="#39d353" fill-opacity=".12" stroke="#39d353" stroke-opacity=".5"/><path d="M860 97 l6 6 l10 -12" fill="none" stroke="#39d353" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="900" y="99" fill="#e6edf3" font-size="17" font-weight="700">verifier</text><text x="900" y="118" fill="#8b949e" font-size="14">checks the outcome</text></g>
+<g class="ck" style="animation-delay:0.75s"><rect x="850" y="138" width="34" height="34" rx="8" fill="#39d353" fill-opacity=".12" stroke="#39d353" stroke-opacity=".5"/><path d="M860 155 l6 6 l10 -12" fill="none" stroke="#39d353" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="900" y="157" fill="#e6edf3" font-size="17" font-weight="700">evidence</text><text x="900" y="176" fill="#8b949e" font-size="14">cited for every score</text></g>
+<g class="ck" style="animation-delay:1.10s"><rect x="850" y="196" width="34" height="34" rx="8" fill="#39d353" fill-opacity=".12" stroke="#39d353" stroke-opacity=".5"/><path d="M860 213 l6 6 l10 -12" fill="none" stroke="#39d353" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="900" y="215" fill="#e6edf3" font-size="17" font-weight="700">human</text><text x="900" y="234" fill="#8b949e" font-size="14">approves every write</text></g>
+</svg>

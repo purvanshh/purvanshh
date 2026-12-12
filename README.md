@@ -1,8 +1,12 @@
 <img src="./assets/header.svg" alt="Purvansh Sahu. Backend, applied ML and agent systems; AI/ML intern at IIT Madras. Currently building Termer, Nexora, PRGuard AI, ARJUNA and DRISE." width="100%"/>
 
-I'm a 4th-year CS student at Scaler School of Technology & BITS Pilani (2023–2027), based in Bangalore. I build backend and AI systems where a model's output is never the last word: a deterministic verifier checks the outcome, every score cites its evidence, and writes wait for a human.
+<img src="./assets/cards/about.svg" width="100%" alt="About: 4th-year CS student at Scaler School of Technology and BITS Pilani (2023 to 2027), based in Bangalore, AI/ML intern at IIT Madras. I build backend and AI systems where a model's output is never the last word: a deterministic verifier checks the outcome, every score cites its evidence, and every write waits for a human."/>
 
-[Portfolio](https://purvanshsahu.site) · [LinkedIn](https://linkedin.com/in/purvansh-sahu) · [Email](mailto:purvansh.23bcs10169@sst.scaler.com)
+<p align="center">
+  <a href="https://purvanshsahu.site"><img src="https://img.shields.io/badge/portfolio-purvanshsahu.site-161b22?style=for-the-badge&logo=googlechrome&logoColor=39d353&labelColor=0d1117" alt="Portfolio: purvanshsahu.site"/></a>
+  <a href="https://linkedin.com/in/purvansh-sahu"><img src="https://img.shields.io/badge/linkedin-purvansh--sahu-161b22?style=for-the-badge&logo=linkedin&logoColor=39d353&labelColor=0d1117" alt="LinkedIn: purvansh-sahu"/></a>
+  <a href="mailto:purvansh.23bcs10169@sst.scaler.com"><img src="https://img.shields.io/badge/email-say%20hi-161b22?style=for-the-badge&logo=gmail&logoColor=39d353&labelColor=0d1117" alt="Email"/></a>
+</p>
 
 <img src="./assets/terminal.svg" alt="Animated terminal. whoami prints Purvansh Sahu, backend and applied ML, AI/ML intern at IIT Madras. ls lists termer, nexora, prguard-ai, arjuna and drise. verify prints: Termer 89 tests across 5 challenges times 50 seeds; Nexora 10 of 10 invoice runs and 10 of 10 leave writes; PRGuard AI 0.92 F1 on 50 real CVE-fix PRs; ARJUNA 188 real flights with 0 expert labels missed; DRISE 0.623 field F1 and 100 percent schema-valid JSON." width="100%"/>
 
